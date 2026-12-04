@@ -285,7 +285,7 @@ body:
     id: network_driver
     attributes:
       label: Network driver
-      description: Network driver that was active when the issue occured
+      description: Network driver that was active when the issue occured.
       multiple: false
       options:
         - TDI
