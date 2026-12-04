@@ -281,6 +281,18 @@ body:
         - Remove X-client-Data header from HTTP request
         - Protect from DPI
 
+  - type: dropdown
+    id: network_driver
+    attributes:
+      label: Network driver
+      multiple: false
+      options:
+        - TDI
+        - WFP
+        - SockFilter
+    validations:
+      required: true
+
   - type: input
     id: customer_id
     attributes:
